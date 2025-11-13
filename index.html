@@ -1,0 +1,1273 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1.0" />
+        <title>Season 3 — Golden Kingdom: A Practical Guide</title>
+        <style>
+            * {
+                margin: 0;
+                padding: 0;
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+                line-height: 1.6;
+                color: #212121;
+                background: #fafafa;
+                min-height: 100vh;
+            }
+
+            .container {
+                max-width: 1200px;
+                margin: 0 auto;
+                padding: 20px;
+                background: #ffffff;
+                border-radius: 8px;
+                margin-top: 20px;
+                margin-bottom: 20px;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            }
+
+            .header {
+                text-align: center;
+                margin-bottom: 30px;
+                padding: 20px;
+                background: #1976d2;
+                border-radius: 8px;
+                color: #ffffff;
+            }
+
+            .header h1 {
+                font-size: 2.5em;
+                margin-bottom: 10px;
+                text-shadow: none;
+            }
+
+            .header .subtitle {
+                font-size: 1.2em;
+                opacity: 1;
+            }
+
+            .nav {
+                background: #424242;
+                padding: 15px;
+                border-radius: 8px;
+                margin-bottom: 30px;
+            }
+
+            .nav ul {
+                list-style: none;
+                display: flex;
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+
+            .nav a {
+                color: #ffffff;
+                text-decoration: none;
+                padding: 8px 15px;
+                border-radius: 5px;
+                background: #616161;
+                transition: all 0.3s ease;
+            }
+
+            .nav a:hover {
+                background: #1976d2;
+            }
+
+            .section {
+                margin-bottom: 40px;
+                padding: 25px;
+                background: #f9f9f9;
+                border-radius: 8px;
+                border-left: 4px solid #1976d2;
+            }
+
+            .section h2 {
+                color: #1976d2;
+                margin-bottom: 20px;
+                padding-bottom: 10px;
+                border-bottom: 2px solid #1976d2;
+                font-size: 1.8em;
+            }
+
+            .section h3 {
+                color: #424242;
+                margin: 20px 0 10px 0;
+                font-size: 1.3em;
+            }
+
+            .section h4 {
+                color: #616161;
+                margin: 15px 0 8px 0;
+                font-size: 1.1em;
+            }
+
+            .key-concepts {
+                background: #34495e;
+                color: #ffffff;
+                border-left-color: #2c3e50;
+            }
+
+            .key-concepts h3 {
+                color: #ffffff;
+            }
+
+            .key-concepts h4 {
+                color: #ffffff;
+            }
+
+            .key-concepts p {
+                color: #ffffff;
+            }
+
+            .key-concepts li {
+                color: #ffffff;
+            }
+
+            .key-concepts h2 {
+                color: white;
+                border-bottom-color: rgba(255, 255, 255, 0.3);
+            }
+
+            .highlight-box {
+                background: #f8fbff;
+                border: 1px solid #1976d2;
+                padding: 15px;
+                margin: 15px 0;
+                border-radius: 5px;
+                border-left: 4px solid #1976d2;
+                color: #000000 !important;
+            }
+
+            .highlight-box p,
+            .highlight-box ul,
+            .highlight-box ol,
+            .highlight-box li,
+            .highlight-box strong,
+            .highlight-box em {
+                color: #000000 !important;
+            }
+
+            .warning-box {
+                background: #fffbfb;
+                border: 1px solid #d32f2f;
+                padding: 15px;
+                margin: 15px 0;
+                border-radius: 5px;
+                border-left: 4px solid #d32f2f;
+                color: #000000 !important;
+            }
+
+            .warning-box p,
+            .warning-box ul,
+            .warning-box ol,
+            .warning-box li,
+            .warning-box strong,
+            .warning-box em {
+                color: #000000 !important;
+            }
+
+            .info-box {
+                background: #fafffe;
+                border: 1px solid #4caf50;
+                padding: 15px;
+                margin: 15px 0;
+                border-radius: 5px;
+                border-left: 4px solid #4caf50;
+                color: #000000 !important;
+            }
+
+            .info-box p,
+            .info-box ul,
+            .info-box ol,
+            .info-box li,
+            .info-box strong,
+            .info-box em {
+                color: #000000 !important;
+            }
+
+            ul,
+            ol {
+                margin-left: 20px;
+                margin-bottom: 15px;
+            }
+
+            li {
+                margin-bottom: 5px;
+            }
+
+            .resistance-table {
+                width: 100%;
+                border-collapse: collapse;
+                margin: 15px 0;
+                background: #ffffff;
+                border-radius: 8px;
+                overflow: hidden;
+                box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+                border: 2px solid #e0e0e0;
+            }
+
+            .resistance-table th,
+            .resistance-table td {
+                padding: 16px;
+                text-align: left;
+                border-bottom: 1px solid #e0e0e0;
+            }
+
+            .resistance-table th {
+                background: #1976d2;
+                color: #ffffff;
+                font-weight: 600;
+                font-size: 14px;
+                text-transform: uppercase;
+                letter-spacing: 0.5px;
+            }
+
+            .resistance-table tr:nth-child(even) {
+                background: #f5f5f5;
+            }
+
+            .resistance-table tr:nth-child(odd) {
+                background: #ffffff;
+            }
+
+            .resistance-table td {
+                color: #212121;
+                font-weight: 500;
+            }
+
+            .timeline {
+                background: #424242;
+                color: white;
+                padding: 20px;
+                border-radius: 8px;
+                margin: 20px 0;
+            }
+
+            .timeline h3 {
+                color: #ffffff;
+                margin-bottom: 15px;
+            }
+
+            .week-section {
+                margin-bottom: 30px;
+                padding: 20px;
+                background: #424242;
+                color: #ffffff;
+                border-radius: 8px;
+            }
+
+            .week-section h2 {
+                color: #ffffff;
+                border-bottom-color: rgba(255, 255, 255, 0.3);
+            }
+
+            .week-section h4 {
+                color: #ffffff;
+            }
+
+            .week-section p {
+                color: #ffffff;
+            }
+
+            .week-section li {
+                color: #ffffff;
+            }
+
+            .week-section h3 {
+                color: #ffffff;
+                margin-bottom: 15px;
+                font-size: 1.4em;
+            }
+
+            .roles-section {
+                display: grid;
+                grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+                gap: 20px;
+                margin-top: 20px;
+            }
+
+            .role-card {
+                background: white;
+                padding: 20px;
+                border-radius: 8px;
+                box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+                border-left: 4px solid #1976d2;
+            }
+
+            .role-card h4 {
+                color: #1976d2;
+                margin-bottom: 10px;
+                font-size: 1.2em;
+            }
+
+            .mistake-item {
+                background: #ffebee;
+                padding: 15px;
+                margin: 10px 0;
+                border-radius: 5px;
+                border-left: 4px solid #d32f2f;
+                color: #b71c1c;
+            }
+
+            @media (max-width: 768px) {
+                .container {
+                    margin: 10px;
+                    padding: 15px;
+                }
+
+                .header h1 {
+                    font-size: 2em;
+                }
+
+                .nav ul {
+                    flex-direction: column;
+                }
+
+                .section {
+                    padding: 15px;
+                }
+
+                .roles-section {
+                    grid-template-columns: 1fr;
+                }
+            }
+
+            .back-to-top {
+                position: fixed;
+                bottom: 20px;
+                right: 20px;
+                background: #1976d2;
+                color: white;
+                border: none;
+                border-radius: 50%;
+                width: 50px;
+                height: 50px;
+                cursor: pointer;
+                font-size: 18px;
+                transition: all 0.3s ease;
+                box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+            }
+
+            .back-to-top:hover {
+                background: #1565c0;
+            }
+
+            .watermark {
+                position: fixed;
+                color: rgba(25, 118, 210, 0.3);
+                font-family: "Segoe UI", sans-serif;
+                font-weight: bold;
+                font-size: 16px;
+                z-index: 9999;
+                pointer-events: none;
+                user-select: none;
+                text-shadow: 1px 1px 2px rgba(255, 255, 255, 0.5);
+            }
+
+            .watermark-top-left {
+                top: 10px;
+                left: 10px;
+            }
+
+            .watermark-bottom-right {
+                bottom: 10px;
+                right: 10px;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Watermarks -->
+        <div class="watermark watermark-top-left">Azza9985</div>
+        <div class="watermark watermark-bottom-right">Azza9985</div>
+
+        <div class="container">
+            <header class="header">
+                <h1>Season 3 — Golden Kingdom: A Practical Guide</h1>
+                <p class="subtitle">
+                    Master the desert-themed economy and new war mechanics
+                </p>
+            </header>
+
+            <nav class="nav">
+                <ul>
+                    <li><a href="#key-concepts">Key Concepts</a></li>
+                    <li><a href="#preparation">Preparation</a></li>
+                    <li><a href="#week1">Week 1: Opening Sprint</a></li>
+                    <li><a href="#week2">Week 2: Consolidate</a></li>
+                    <li><a href="#week3">Week 3: Faction Awards</a></li>
+                    <li><a href="#week4">Week 4: Spice Wars</a></li>
+                    <li><a href="#week7">Week 7: Faction Duel</a></li>
+                    <li><a href="#heroes">Heroes & Gear</a></li>
+                    <li><a href="#economy">Resource Economy</a></li>
+                    <li><a href="#combat">Combat Tactics</a></li>
+                    <li><a href="#roles">Roles & Duties</a></li>
+                    <li><a href="#mistakes">Common Mistakes</a></li>
+                </ul>
+            </nav>
+
+            <section
+                id="introduction"
+                class="section">
+                <h2>Season 3 — Golden Kingdom: A practical guide</h2>
+                <p>
+                    Season 3 introduces a desert-themed economy and new map/war
+                    mechanics centered on Mithril, Sacred Water, Digging
+                    Strongholds, Sandworms, and faction-wide wars. The season
+                    rewards careful resource management, coordinated alliance
+                    play, and smart use of new offensive tools (Warlord Missile,
+                    Muse's Mummy Army, Duel Missiles). Your short-term goal is
+                    to secure steady Mithril and Sacred Water flows and raise
+                    curse (virus) resistance; your long-term goal is to win
+                    faction fights and the Faction Duel/Capitol conflicts.
+                </p>
+            </section>
+
+            <section
+                id="key-concepts"
+                class="section key-concepts">
+                <h2>Key season concepts (quick context)</h2>
+                <ul>
+                    <li>
+                        <strong>Mithril and Sacred Water</strong> are the new
+                        seasonal resources. They power seasonal buildings and
+                        labs; get them early and often.
+                    </li>
+                    <li>
+                        <strong>Curse (virus) resistance</strong> is a gating
+                        stat. Higher resistance lets you fight tougher guardians
+                        and capture higher-level Digging Strongholds.
+                    </li>
+                    <li>
+                        <strong>Digging Strongholds</strong> are the season's
+                        "dig sites" that generate hourly Mithril for the
+                        alliance and can be captured (limited captures per day
+                        and per alliance).
+                    </li>
+                    <li>
+                        <strong>Sandworms</strong> drop Sandworm Scales that you
+                        redeem in the Desert Bazaar for Mithril and Sacred
+                        Water.
+                    </li>
+                    <li>
+                        <strong>Wars shift</strong> from single-server to
+                        cross-faction events across warzones — Faction Awards
+                        (week 3), Spice Wars (week 4), and the big Faction
+                        Duel/Capitol conflicts (week 7).
+                    </li>
+                    <li>
+                        <strong>New alliance skills:</strong> Warlord Missile
+                        and Muse's Mummy Army (attacker tools that require prep
+                        and reveal the caster), plus Duel Missiles produced via
+                        Missile Factories during the Faction Duel.
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="preparation"
+                class="section">
+                <h2>Before the season starts — preparation matters</h2>
+                <p>
+                    A few purchases and alliance plans before launch
+                    exponentially improve your early advantage.
+                </p>
+
+                <h3>What to buy</h3>
+                <ul>
+                    <li>
+                        Buy <strong>Battle Pass</strong> on day 1 of the season
+                        (provides steady returns). Buy the
+                        <strong>Weekly Pass</strong> as soon as it appears—this
+                        unlocks the 5th Blessing Fountain.
+                    </li>
+                    <li>
+                        Buy <strong>Scarlett shards</strong> and
+                        <strong>Universal Epic shards</strong> from available
+                        stores to prepare for UR upgrade events.
+                    </li>
+                    <li>
+                        If you find the
+                        <strong>Eternal Pyramid decoration</strong> in the Black
+                        Market and can afford it, get it—its buff helps during
+                        Season 3 (note: it's a decoration, not a base skin).
+                    </li>
+                </ul>
+
+                <h3>Alliance and tech prep</h3>
+                <ul>
+                    <li>
+                        Ask your alliance leaders (R4/R5) to prioritize
+                        <strong>Veteran Craftsman</strong> alliance tech
+                        (reduces seasonal building costs).
+                    </li>
+                    <li>
+                        Personally prioritize
+                        <strong>Master Craftsman</strong> research to reduce
+                        building costs.
+                    </li>
+                    <li>
+                        If you play Engineer, plan toward the level 35 "Resource
+                        Saving" skill (it reduces building costs slightly).
+                    </li>
+                    <li>
+                        Pick a <strong>Resistance Leader</strong> inside your
+                        alliance — a strong, active player who will buy passes
+                        and spend packs to raise curse resistance quickly.
+                        Reserve Mithril and Sacred Water tiles for them. Their
+                        high resistance will be used to lead rallies and let
+                        lower-resistance players participate effectively.
+                    </li>
+                </ul>
+
+                <h3>Save key consumables</h3>
+                <p>
+                    Do not use all hero return tickets in prior seasons; save a
+                    portion to use during Season 3 opening days when even small
+                    amounts of Mithril/Sacred Water are very valuable.
+                </p>
+            </section>
+
+            <section
+                id="week1"
+                class="section week-section">
+                <h2>Week 1: opening sprint — secure income & resistance</h2>
+                <p>
+                    The first days are the hardest (mithril shortage + low
+                    resistance). The objective is to secure income streams and
+                    build curse resistance quickly.
+                </p>
+
+                <h3>What to focus on</h3>
+                <ul>
+                    <li>Buy Battle Pass and Weekly Pass immediately.</li>
+                    <li>
+                        Keep
+                        <strong>Protector's Field capped at level 10</strong>.
+                        Level 11+ consumes Mithril/Sacred Water you'll need
+                        elsewhere; level 10 gives full protector features for
+                        now.
+                    </li>
+                    <li>
+                        Stack radar missions before reset so you can get a
+                        Desert Ruins mission right after season start (this can
+                        give Mithril).
+                    </li>
+                    <li>
+                        Wait to kill Doom Walker until Season 3 begins —
+                        first-kill rewards are huge. Each day kill the highest
+                        Doom Walker you can for first-blood rewards (e.g., level
+                        ~190 gave strong Mithril on some servers).
+                    </li>
+                    <li>
+                        Start killing small zombies (safe levels) for early
+                        first-kill rewards.
+                    </li>
+                    <li>
+                        Hunt sandworms and gather Sandworm Scales; redeem scales
+                        at the Desert Bazaar for Mithril and Sacred Water.
+                    </li>
+                    <li>
+                        Upgrade Blessing Fountains in a group strategy: unlock
+                        all fountains first (each reaches 15 to unlock the
+                        next), then raise them in unison from 16 onward. This
+                        saves resources and unlocks benefits orderly.
+                    </li>
+                </ul>
+
+                <h3>Alliance tasks</h3>
+                <ul>
+                    <li>
+                        Use your Resistance Leader as rally leader for guardian
+                        and digging stronghold fights — the leader's virus
+                        resistance applies to all rally participants (if the
+                        leader's resistance is higher than the participant's).
+                    </li>
+                    <li>
+                        Reserve alliance tiles of Mithril and Sacred Water for
+                        the Resistance Leader.
+                    </li>
+                    <li>
+                        Identify who will spam mitrhil packs in the first week
+                        (if your alliance will buy packs, they are most valuable
+                        in week 1).
+                    </li>
+                </ul>
+
+                <h3>Digging Strongholds — capturing basics</h3>
+                <div class="info-box">
+                    <p>
+                        Digging Strongholds produce hourly Mithril for the
+                        alliance. Capture them ASAP but sensibly:
+                    </p>
+                    <ul>
+                        <li>
+                            You can own up to
+                            <strong>8 dig sites total</strong>.
+                        </li>
+                        <li>
+                            The alliance maximum daily capture limit is
+                            <strong>2</strong>.
+                        </li>
+                        <li>
+                            Captures require defeating Guardians protected by
+                            high virus resistance (see the resistance target
+                            below).
+                        </li>
+                        <li>
+                            Initial capture is multi-rally; once guardians are
+                            beaten, you must reinforce up to 10 squads to reach
+                            100% capture. The capture window is 4 hours—if you
+                            don't reach 100%, attempt fails.
+                        </li>
+                    </ul>
+                </div>
+
+                <h4>Virus resistance targets (official approximate):</h4>
+                <table class="resistance-table">
+                    <thead>
+                        <tr>
+                            <th>Level</th>
+                            <th>Virus Resistance Required</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Level 1</td>
+                            <td>~3,750</td>
+                        </tr>
+                        <tr>
+                            <td>Level 2</td>
+                            <td>~6,250</td>
+                        </tr>
+                        <tr>
+                            <td>Level 3</td>
+                            <td>~8,250</td>
+                        </tr>
+                        <tr>
+                            <td>Level 4</td>
+                            <td>~9,750</td>
+                        </tr>
+                        <tr>
+                            <td>Level 5</td>
+                            <td>~10,250</td>
+                        </tr>
+                        <tr>
+                            <td>Level 6</td>
+                            <td>~10,750</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="highlight-box">
+                    <p>
+                        <strong>Practical early goal:</strong> aim for your
+                        alliance to secure at least 1–2 level 1 Digging
+                        Strongholds in day 1, and try to expand to 3–4 by day 2
+                        if your active players achieve ~2,000–3,500 resistance
+                        and high squad sizes.
+                    </p>
+                </div>
+
+                <h3>Saving and using protectors</h3>
+                <div class="warning-box">
+                    <p>
+                        Desert Protectors are one-use troops (do not return).
+                        Use them carefully on:
+                    </p>
+                    <ul>
+                        <li>Capturing strongholds</li>
+                        <li>Giant Sandworms</li>
+                        <li>World Boss / Doom Elite record runs</li>
+                        <li>
+                            Helping Resistance Leader take down high-level doom
+                            elites
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <section
+                id="week2"
+                class="section week-section">
+                <h2>Week 2: consolidate captures and scale up</h2>
+                <p>
+                    You should be collecting hourly Mithril from captured
+                    strongholds, trapping sandworms, and steadily increasing
+                    curse resistance and Blessing Fountain/Curse Lab levels.
+                </p>
+
+                <h3>Key objectives</h3>
+                <ul>
+                    <li>
+                        Keep Protector's Field at level 10 (don't overspend).
+                    </li>
+                    <li>
+                        Continue the grouped upgrades on Blessing
+                        Fountains—raise each to 15 to unlock all, then
+                        synchronize upgrades above 15.
+                    </li>
+                    <li>Kill Doom Walkers daily for first-kill rewards.</li>
+                    <li>
+                        Use the Trap Landmine professional skill to trap
+                        sandworms efficiently (place the trap ahead of the
+                        worm's turning point).
+                    </li>
+                    <li>
+                        Reinforce Digging Strongholds and collect hourly Mithril
+                        religiously (Alliance → Alliance Cities → Digging
+                        Strongholds → Claim all hourly).
+                    </li>
+                    <li>
+                        Improve personal/alliance tech for building-cost
+                        reductions (Master Craftsman, Veteran Craftsman).
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="week3"
+                class="section week-section">
+                <h2>Week 3: Faction Awards — choose wisely</h2>
+                <p>
+                    This week divides warzones into Scarlet Legion and Golden
+                    Tribe and determines which sides fight in Spice Wars.
+                </p>
+
+                <h3>Phases & what they mean</h3>
+                <ol>
+                    <li>
+                        <strong>Phase 1 (leader selection):</strong> the top two
+                        warzones by strength become faction leaders. There's a
+                        coin toss for which leader goes to which faction.
+                        Minimal action; coordinate with your warzone leadership
+                        if you are a top warzone.
+                    </li>
+                    <li>
+                        <strong>Phase 2 (faction selection):</strong> presidents
+                        choose which faction to join. Options include Reveal
+                        Identity (gives each player diamonds); presidents can
+                        Force Join (displace a random warzone) if the desired
+                        faction is full (has a cooldown).
+                    </li>
+                    <li>
+                        <strong>Phase 3 (faction notice):</strong> final
+                        assignments are announced.
+                    </li>
+                </ol>
+
+                <h3>What you should plan</h3>
+                <ul>
+                    <li>
+                        Decide with your warzone which faction to join
+                        strategically—consider which warzones will be opponents
+                        in the Spice War and which alliances you want to align
+                        with.
+                    </li>
+                    <li>
+                        If your president can reveal identity and your warzone
+                        would benefit (500 diamonds to players), discuss whether
+                        to accept.
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="week4"
+                class="section week-section">
+                <h2>Week 4: Spice Wars — cross-faction conflict</h2>
+                <p>
+                    Spice Wars are faction-based wars across warzones. Winning
+                    attackers plunder Spice from defending alliances; secondary
+                    buildings are crucial targets.
+                </p>
+
+                <h3>Event flow</h3>
+                <ol>
+                    <li>
+                        <strong>Declaration (R4+):</strong> attackers declare
+                        the defending alliance they will fight. You can change
+                        the declared target until the end of this stage.
+                    </li>
+                    <li>
+                        <strong>Invitation:</strong> defenders can invite
+                        defense partners from the same faction (R4+ manage
+                        invites).
+                    </li>
+                    <li>
+                        <strong>Preparation:</strong> alliances finalize
+                        reinforcements and war plans (this is when you must
+                        distribute reinforcements across ALL buildings you
+                        intend to defend).
+                    </li>
+                    <li>
+                        <strong>War:</strong> fights happen in a limited time
+                        window (20–40 minutes depending on participant balance).
+                        Secondary buildings (Mithril Plant, Exploratory Well,
+                        Sacred Water Hut, Obelisk) each grant 5% plunder when
+                        destroyed. Alliance Center destruction grants an
+                        additional 10% and ends the war immediately, so
+                        attackers often destroy secondaries first then the
+                        Center.
+                    </li>
+                </ol>
+
+                <h3>Important defensive advice</h3>
+                <div class="warning-box">
+                    <ul>
+                        <li>
+                            Reinforce every building you want to keep (not just
+                            the Alliance Center). Secondary buildings are an
+                            easy source of plunder if left undefended.
+                        </li>
+                        <li>
+                            Attackers should focus secondary buildings first
+                            (30k durability) and then the Alliance Center
+                            (200k). This maximizes plunder up to 30%.
+                        </li>
+                        <li>
+                            Warlord Missile and Muse Mummy Army can be used in
+                            preparation and war stages. Launching them reveals
+                            the caster's base during the prep window—be ready to
+                            defend revealed positions.
+                        </li>
+                    </ul>
+                </div>
+
+                <h3>Warlord Missile — use carefully</h3>
+                <div class="info-box">
+                    <p>
+                        The Warlord Missile damages and relocates bases within a
+                        35×35 area, creates Contaminated Land (no shields for an
+                        hour), and relocates bases to random map positions.
+                        Launch prep lasts 3 minutes and reveals the Warlord's
+                        base to the server (attackable). If the Warlord moves
+                        during prep, the missile fails and goes on cooldown (72
+                        hours).
+                    </p>
+                    <p>
+                        <strong>Coordinate launches</strong> — they're powerful
+                        but risky. Use them when you can protect the revealed
+                        base or expect allied protection during the prep window.
+                    </p>
+                </div>
+
+                <h3>Muse's Mummy Army — a companion weapon</h3>
+                <p>
+                    Works similar to Warlord Missile: the Muse's base is
+                    revealed during prep and the Mummy Army arrives to
+                    damage/map effect areas. The exact mechanical damage to
+                    buildings may differ; it's primarily an area-damage /
+                    disruption tool.
+                </p>
+            </section>
+
+            <section class="section week-section">
+                <h2>Week 5: recover and continue resource building</h2>
+                <p>
+                    After Spice Wars, rebuild what was taken and continue
+                    resource gathering. Use this week to finish Blessing
+                    Fountain and Curse Lab upgrades sensibly, and continue to
+                    collect Sandworm Scales and kill Doom Walkers for Mithril.
+                </p>
+            </section>
+
+            <section class="section week-section">
+                <h2>Week 6: War's Eve & preparation for Faction Duel</h2>
+                <p>
+                    War's Eve introduces special bonuses (protector conversion
+                    rates, amulet effects, Missile Duel Factories visibility).
+                    Use this week to convert protectors if conversion bonuses
+                    are favorable and to plan control of Missile Factories for
+                    the final Capitol battles.
+                </p>
+
+                <h3>What to do</h3>
+                <ul>
+                    <li>
+                        Convert Protectors when conversion gives a good bonus
+                        (War's Eve often increases conversion rates).
+                    </li>
+                    <li>
+                        Prepare to contest Missile Factories in Capitol
+                        area—these produce Duel Missiles during the Faction
+                        Duel.
+                    </li>
+                    <li>
+                        Continue collecting high-point activities that feed into
+                        Faction Duel (Alliance Duels, Desert Storm, Arms Race,
+                        Arena tops).
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="week7"
+                class="section week-section">
+                <h2>Week 7: Faction Duel and Capitol War — the finale</h2>
+                <p>
+                    This week decides which faction gains final honors and large
+                    spice bonuses. The Duel lasts 7 days: 6 days of contesting
+                    invasion rights and 1 day (Sunday) for the final battle at
+                    12:00 server time.
+                </p>
+
+                <h3>Structure</h3>
+                <ul>
+                    <li>
+                        <strong>Days 1–6:</strong> the four warzones per faction
+                        compete for points through many events; the faction with
+                        most points wins attack rights.
+                    </li>
+                    <li>
+                        <strong>Day 7 (Battle Day):</strong> a final
+                        faction-wide assault occurs at the defending faction's
+                        major warzone (Capitol and Cannons). Capturing the
+                        Capitol or Cannons yields big faction spice bonuses
+                        (Control Capitol = +10M; each Cannon = +5M). Missile
+                        Factories around the Capitol produce Duel Missiles that
+                        the Warlord can use.
+                    </li>
+                </ul>
+
+                <h3>Tips for success</h3>
+                <ul>
+                    <li>
+                        Encourage alliance members to maximize daily point
+                        sources (Arena rank, Desert Storm wins, Alliance Duel
+                        victories and MVPs, truck plunders on other servers,
+                        Arms Race).
+                    </li>
+                    <li>
+                        Control Missile Factories if possible—each factory gives
+                        Duel Missiles used by your Warlord.
+                    </li>
+                    <li>
+                        Coordinate Warlord and Muse timings for maximum effect
+                        and avoid launching when you can't defend the exposed
+                        base.
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="heroes"
+                class="section">
+                <h2>Exclusive heroes and seasonal gear</h2>
+                <ul>
+                    <li>
+                        <strong>Scarlett:</strong> obtain shards early and
+                        prepare to upgrade—she can be upgraded to UR.
+                    </li>
+                    <li>
+                        <strong
+                            >Heroes that will get Season 3 exclusive
+                            weapons:</strong
+                        >
+                        Marshall, Schuyler, and McGregor. These heroes have
+                        Desert Blessing and should be prioritized to 5★ if you
+                        want to receive the exclusive weapons.
+                    </li>
+                    <li>
+                        <strong>Eternal Pyramid:</strong> a decoration
+                        obtainable from Black Market in previous season events;
+                        it provides a season buff (buy if available).
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="economy"
+                class="section">
+                <h2>Where to spend and where to save (resource economy)</h2>
+                <ul>
+                    <li>
+                        <strong>Protectors:</strong> single-use soldiers — use
+                        them only for high-value targets (Digging Strongholds,
+                        Giant Sandworms, key world boss runs or
+                        alliance-critical fights).
+                    </li>
+                    <li>
+                        <strong>Protector's Field:</strong> limit to level 10 at
+                        the start — don't waste Mithril and Sacred Water on
+                        higher levels early.
+                    </li>
+                    <li>
+                        <strong>Blessing Fountains:</strong> upgrade them
+                        grouped—bring each to 15 to unlock the next, then raise
+                        them together to reduce resource strain.
+                    </li>
+                    <li>
+                        <strong>Curse Research Lab:</strong> upgrade as your
+                        Sacred Water allows; check alliance and tech discounts.
+                    </li>
+                    <li>
+                        <strong>Tech & profession:</strong> Master Craftsman,
+                        Veteran Craftsman, and Engineer Resource Saving are
+                        small but important savings on building costs.
+                    </li>
+                    <li>
+                        <strong>Battle Pass & Weekly Pass:</strong> high ROI—buy
+                        early.
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="combat"
+                class="section">
+                <h2>Combat & rally tactics — practical notes</h2>
+                <ul>
+                    <li>
+                        <strong>Rally leader trick:</strong> the rally leader's
+                        curse resistance is applied to all rally members who
+                        have lower resistance. Put your highest-resistance
+                        player as rally leader when fighting Guardians/Doom
+                        Elites to allow less-resistant allies to participate.
+                    </li>
+                    <li>
+                        <strong>Participation rallies:</strong> to earn
+                        participation rewards for captures, a player may start a
+                        low-power "participation" rally — this counts for
+                        participation rewards while not risking high-value
+                        troops.
+                    </li>
+                    <li>
+                        <strong>Reinforcement caps:</strong> Digging Strongholds
+                        allow up to 10 reinforcing squads during capture.
+                        Alliance Center supports more (Center 100
+                        reinforcements; secondary buildings 20 each during Spice
+                        Wars).
+                    </li>
+                    <li>
+                        <strong>Daily capture limit:</strong> alliance-wide
+                        limit of 2 Digging Stronghold captures per day. Plan who
+                        captures and when.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>War defense checklist (leaders & defenders)</h2>
+                <ul>
+                    <li>
+                        Distribute reinforcements across every building you want
+                        to save — do not concentrate only on the Alliance
+                        Center.
+                    </li>
+                    <li>
+                        If you expect to be attacked, pre-assign defense
+                        partners (Invitation stage) and coordinate
+                        reinforcements.
+                    </li>
+                    <li>
+                        If your Alliance is the target of a Warlord or Muse
+                        launch, immediately respond during the 3-minute prep
+                        window — the launch reveals the caster's base and allows
+                        server-wide attacks.
+                    </li>
+                    <li>
+                        If the Alliance Center is destroyed, the attackers loot
+                        spices and the war ends immediately—rebuild quickly if
+                        you want to defend the next round.
+                    </li>
+                </ul>
+            </section>
+
+            <section class="section">
+                <h2>Rewards and how to maximize them</h2>
+                <ul>
+                    <li>
+                        <strong>First-kill rewards</strong> (Doom Walker,
+                        Sandworm, world bosses) are very lucrative—prioritize
+                        them daily.
+                    </li>
+                    <li>
+                        <strong>Sandworm Scales:</strong> redeem at Desert
+                        Bazaar for Mithril and Sacred Water—collect scales and
+                        convert them as needed.
+                    </li>
+                    <li>
+                        <strong>Digging Strongholds:</strong> hourly Mithril for
+                        all alliance members—capture early and collect hourly.
+                    </li>
+                    <li>
+                        <strong>Spice plunder</strong> (Spice Wars): destroy
+                        each secondary building to plunder 5% spice; destroying
+                        the Alliance Center grants an extra 10%. A
+                        well-coordinated attacker can plunder up to 30% by
+                        taking all secondaries and the Center.
+                    </li>
+                    <li>
+                        <strong>Battle Pass & war chests:</strong> claim daily
+                        and track event progression to maximize seasonal rewards
+                        and hero shards.
+                    </li>
+                </ul>
+            </section>
+
+            <section
+                id="mistakes"
+                class="section">
+                <h2>Common mistakes to avoid</h2>
+                <div class="mistake-item">
+                    <strong
+                        >Upgrading Protector's Field past level 10 too
+                        early</strong
+                    >
+                    (wastes precious Mithril/Sacred Water).
+                </div>
+                <div class="mistake-item">
+                    <strong
+                        >Forgetting to collect alliance hourly rewards</strong
+                    >
+                    and season banner goals after events—many players lose
+                    significant resources by not claiming.
+                </div>
+                <div class="mistake-item">
+                    <strong
+                        >Leaving secondary buildings undefended in Spice
+                        Wars</strong
+                    >
+                    (gives attackers easy plunder).
+                </div>
+                <div class="mistake-item">
+                    <strong
+                        >Launching Warlord Missile without coordinating
+                        defenses</strong
+                    >
+                    — the 3-minute reveal makes your Warlord vulnerable.
+                </div>
+                <div class="mistake-item">
+                    <strong
+                        >Spending all hero return tickets or mithril packs
+                        before the new season opening</strong
+                    >
+                    — having stock to spend in early Season 3 often yields
+                    better returns.
+                </div>
+            </section>
+
+            <section
+                id="roles"
+                class="section">
+                <h2>Roles & short duties (who should do what)</h2>
+                <div class="roles-section">
+                    <div class="role-card">
+                        <h4>R4 / R5 / Presidents:</h4>
+                        <ul>
+                            <li>
+                                Prioritize Veteran Craftsman alliance tech
+                                pre-season.
+                            </li>
+                            <li>Coordinate faction choices in week 3.</li>
+                            <li>
+                                Manage war declarations, invitation responses,
+                                and reinforcements during Spice Wars.
+                            </li>
+                            <li>
+                                Appoint and protect the Warlord and Muse for
+                                missile/mummy ops.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="role-card">
+                        <h4>Warlord:</h4>
+                        <ul>
+                            <li>
+                                Prepare missiles strategically and avoid risky
+                                launches unless supported.
+                            </li>
+                            <li>
+                                Coordinate with alliance to place defenses and
+                                body blocks only when safe.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="role-card">
+                        <h4>Resistance Leader:</h4>
+                        <ul>
+                            <li>
+                                Spend to raise curse resistance quickly; lead
+                                guardian rallies to allow others to participate.
+                            </li>
+                            <li>
+                                Be the rally leader for Digging Stronghold
+                                captures when feasible.
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="role-card">
+                        <h4>Regular members:</h4>
+                        <ul>
+                            <li>
+                                Kill daily Doom Walker you can, hunt sandworms,
+                                collect scales, participate in alliances'
+                                captures and reinforcements.
+                            </li>
+                            <li>
+                                Keep some hero return tickets for the season
+                                start if you can.
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <footer
+                style="
+                    text-align: center;
+                    margin-top: 40px;
+                    padding: 20px;
+                    background: #2c3e50;
+                    color: white;
+                    border-radius: 8px;
+                ">
+                <p>
+                    Good luck commanding in Season 3 — Golden Kingdom! May your
+                    alliances prosper and your faction claim victory!
+                </p>
+            </footer>
+        </div>
+
+        <button
+            class="back-to-top"
+            onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+            title="Back to top">
+            ↑
+        </button>
+
+        <script>
+            // Show/hide back to top button
+            window.addEventListener("scroll", function () {
+                const button = document.querySelector(".back-to-top");
+                if (window.scrollY > 300) {
+                    button.style.display = "block";
+                } else {
+                    button.style.display = "none";
+                }
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll(".nav a").forEach(anchor => {
+                anchor.addEventListener("click", function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(
+                        this.getAttribute("href")
+                    );
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: "smooth",
+                            block: "start",
+                        });
+                    }
+                });
+            });
+        </script>
+    </body>
+</html>
